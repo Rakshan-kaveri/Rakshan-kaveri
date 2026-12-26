@@ -55,8 +55,6 @@ Full-stack weather platform: interactive map with 8 live layers (satellite, rada
 | --- | --- | --- |
 | [StreamVault](https://github.com/Rakshan-kaveri/StreamVault) · [Live demo ↗](https://stream.rakzu.xyz) | Netflix-style streaming platform with Google sign-in; videos in Cloudflare R2 with direct browser uploads and signed-link streaming, so a free-tier VM only runs the API; admin dashboard with per-user watch history and per-video stats | Java 21, Spring Boot, PostgreSQL, React, TypeScript, Cloudflare R2, Google OAuth, FFmpeg, Docker |
 | [Hotel Management System](https://github.com/Rakshan-kaveri/Hotel-Management-System) | Desktop app for rooms, bookings, services and checkout, backed by MySQL | Java, JavaFX, JDBC, MySQL, Maven |
-| [AI Study Buddy](https://github.com/Rakshan-kaveri/AI-Study-Buddy) | Browser-based study assistant that turns notes into focused learning activities, with note-based chat and study tools | HTML, CSS, JavaScript |
-| [PPS Lab Codes](https://github.com/Rakshan-kaveri/PPS-LAB-CODES) | C lab solutions for the PPS lab at MIT Manipal, for students to learn from | C |
 
 ## 🧰 Tech stack
 
