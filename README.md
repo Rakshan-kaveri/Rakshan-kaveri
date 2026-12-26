@@ -37,8 +37,8 @@ Full-stack weather platform: interactive map with 8 live layers (satellite, rada
 
 | Extension | What it does | Stack |
 | --- | --- | --- |
-| [ChatBinder](https://github.com/Rakshan-kaveri/ChatBinder) · [Chrome Web Store ↗](https://chromewebstore.google.com/detail/picnppadgkhebdkohmmoljampbeckmec) | Saves ChatGPT, Claude, Gemini and DeepSeek chats as PDF, Word (.docx), Markdown, HTML, JSON or PNG, and downloads any code block in a reply as a ready-to-run source file. Free and unlimited, no account | JavaScript, Chrome Extensions (MV3) |
-| [ChatShift](https://github.com/Rakshan-kaveri/chatshift) | When one AI hits its usage limit, moves the chat to another AI or account: builds a handoff prompt that fits, opens the new chat and fills the message box. Also exports chats to Markdown, PDF or a ZIP with code files. Works on 10 AI sites, fully local | JavaScript, Chrome Extensions (MV3) |
+| [ChatBinder](https://github.com/Rakshan-kaveri/ChatBinder) · [Chrome Web Store ↗](https://chromewebstore.google.com/detail/chatbinder-save-ai-chats/picnppadgkhebdkohmmoljampbeckmec) | Saves ChatGPT, Claude, Gemini and DeepSeek chats as PDF, Word (.docx), Markdown, HTML, JSON or PNG, and downloads any code block in a reply as a ready-to-run source file. Free and unlimited, no account | JavaScript, Chrome Extensions (MV3) |
+| [ChatShift](https://github.com/Rakshan-kaveri/chatshift) · [Chrome Web Store ↗](https://chromewebstore.google.com/detail/chatshift-%E2%80%93-transfer-ai-c/hpambomkgjjoomekenfajhnnmbicdnag) | When one AI hits its usage limit, moves the chat to another AI or account: builds a handoff prompt that fits, opens the new chat and fills the message box. Also exports chats to Markdown, PDF or a ZIP with code files. Works on 10 AI sites, fully local | JavaScript, Chrome Extensions (MV3) |
 | [Playback Pace](https://github.com/Rakshan-kaveri/playback-pace) | Playback speed (0.25×–5×) for YouTube, Netflix and JioHotstar, plus forced video quality, a YouTube "Skip sponsor" button (SponsorBlock) and auto-skip for intros and recaps. End-to-end tested in Chrome | JavaScript, Chrome Extensions (MV3), Puppeteer |
 
 ## 🔌 Embedded & IoT
