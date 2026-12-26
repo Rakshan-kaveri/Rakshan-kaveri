@@ -33,12 +33,30 @@ Full-stack weather platform: interactive map with 8 live layers (satellite, rada
 
 `TypeScript` `Next.js 15` `React 19` `PostgreSQL` `Prisma` `NextAuth` `Leaflet` `Tailwind CSS`
 
+## 🧩 Browser extensions
+
+| Extension | What it does | Stack |
+| --- | --- | --- |
+| [ChatBinder](https://github.com/Rakshan-kaveri/ChatBinder) · [Chrome Web Store ↗](https://chromewebstore.google.com/detail/picnppadgkhebdkohmmoljampbeckmec) | Saves ChatGPT, Claude, Gemini and DeepSeek chats as PDF, Word (.docx), Markdown, HTML, JSON or PNG, and downloads any code block in a reply as a ready-to-run source file. Free and unlimited, no account | JavaScript, Chrome Extensions (MV3) |
+| [ChatShift](https://github.com/Rakshan-kaveri/chatshift) | When one AI hits its usage limit, moves the chat to another AI or account: builds a handoff prompt that fits, opens the new chat and fills the message box. Also exports chats to Markdown, PDF or a ZIP with code files. Works on 10 AI sites, fully local | JavaScript, Chrome Extensions (MV3) |
+| [Playback Pace](https://github.com/Rakshan-kaveri/playback-pace) | Playback speed (0.25×–5×) for YouTube, Netflix and JioHotstar, plus forced video quality, a YouTube "Skip sponsor" button (SponsorBlock) and auto-skip for intros and recaps. End-to-end tested in Chrome | JavaScript, Chrome Extensions (MV3), Puppeteer |
+
+## 🔌 Embedded & IoT
+
+| Project | What it is | Stack |
+| --- | --- | --- |
+| [AquaTank](https://github.com/Rakshan-kaveri/AquaTank) | Automatic water-tank pump control for a 3-floor house: a roof ESP32 with ultrasonic sensors measures two tanks, a ground-floor ESP32 presses the existing pump switch with servos (no mains wiring touched), and an Android app shows live levels, flow graphs and alerts | ESP32, Arduino C++, Kotlin, Jetpack Compose |
+| [VoiceBit](https://github.com/Rakshan-kaveri/VoiceBit) | Fully on-device TinyML voice control: an INT8 1D-CNN (1,974 parameters, 91.8% validation accuracy) recognises 5 motion commands on an ESP32, with output on LEDs or an LPC1768 board's LCD over UART. No cloud | ESP32, Edge Impulse, TensorFlow Lite Micro, LPC1768, Embedded C |
+| [ESP32 WiFi Range Test](https://github.com/Rakshan-kaveri/ESP32-WiFi-Range-Test) | Carry an ESP32 floor to floor and see live signal strength, quality rating and per-floor averages on a phone web page, the Serial Monitor or the onboard LED | ESP32, Arduino C++ |
+
 ## 📂 More on GitHub
 
 | Project | What it is | Stack |
 | --- | --- | --- |
 | [StreamVault](https://github.com/Rakshan-kaveri/StreamVault) · [Live demo ↗](https://stream.rakzu.xyz) | Netflix-style streaming platform with Google sign-in; videos in Cloudflare R2 with direct browser uploads and signed-link streaming, so a free-tier VM only runs the API; admin dashboard with per-user watch history and per-video stats | Java 21, Spring Boot, PostgreSQL, React, TypeScript, Cloudflare R2, Google OAuth, FFmpeg, Docker |
 | [Hotel Management System](https://github.com/Rakshan-kaveri/Hotel-Management-System) | Desktop app for rooms, bookings, services and checkout, backed by MySQL | Java, JavaFX, JDBC, MySQL, Maven |
+| [AI Study Buddy](https://github.com/Rakshan-kaveri/AI-Study-Buddy) | Browser-based study assistant that turns notes into focused learning activities, with note-based chat and study tools | HTML, CSS, JavaScript |
+| [PPS Lab Codes](https://github.com/Rakshan-kaveri/PPS-LAB-CODES) | C lab solutions for the PPS lab at MIT Manipal, for students to learn from | C |
 
 ## 🧰 Tech stack
 
@@ -46,6 +64,7 @@ Full-stack weather platform: interactive map with 8 live layers (satellite, rada
 - **Web:** React, Next.js, Node.js, Express, Tailwind CSS, WebRTC, WebSockets
 - **Data:** PostgreSQL, MySQL, Prisma
 - **Security:** Web Crypto API (ECDH, ECDSA, AES-GCM, HKDF), OAuth 2.0, TURN/STUN
+- **Embedded & mobile:** ESP32, LPC1768, Arduino, TinyML (Edge Impulse), Kotlin, Jetpack Compose
 - **Infra & tools:** Docker, Linux, Nginx, Google Cloud, Cloudflare Tunnel, Git, Playwright, Postman
 
 ## 🤝 Connect
