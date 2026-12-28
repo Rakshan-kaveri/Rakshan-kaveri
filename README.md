@@ -41,8 +41,8 @@ Free study app for Windows, Mac, Linux and Android: write notes on top of lectur
 
 - Opens PDF, PowerPoint and Word files, or starts from lined, grid, dots or Cornell paper
 - Stylus pressure with palm rejection, bright highlighters, your own colours, voice notes, pictures and video on the page
-- Cross-platform reading: the same pages, handwriting and pictures on every system, offline too, and as a PDF in Google Drive on devices without the app
-- Two-way sync between tablet and laptop through the student's own Google Drive, working offline and keeping both versions if they clash
+- Cross-platform reading using Google Drive: the same notes on Windows, Mac, Linux and Android, offline too, and as a PDF in Drive on devices without the app
+- Two-way sync between tablet and laptop, working offline and keeping both versions if they clash
 - Class folders with the date and time filled in, and export to PDF or PowerPoint
 - One JavaScript codebase packaged with Tauri (Rust) and Capacitor, built and opened on all four systems by GitHub Actions
 
