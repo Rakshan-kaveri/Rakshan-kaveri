@@ -35,12 +35,13 @@ Full-stack weather platform: interactive map with 8 live layers (satellite, rada
 
 ### 📝 [TakeNote](https://github.com/Rakshan-kaveri/takenote-app) · [Download ↗](https://github.com/Rakshan-kaveri/takenote-app/releases/latest)
 
-Free study app for Windows, Mac, Linux and Android: write notes on top of lecture slides, then fade the slides away and test yourself.
+Free study app for Windows, Mac, Linux and Android: write notes over lecture slides on a tablet, read the same notes on any device, then fade the slides away and test yourself.
 
-[![TakeNote on a laptop and a tablet, with handwritten notes over a lecture slide and in a notebook](https://raw.githubusercontent.com/Rakshan-kaveri/takenote-app/main/docs/cover.png)](https://github.com/Rakshan-kaveri/takenote-app)
+[![The same lecture slide with the same handwritten notes on a laptop and a tablet](https://raw.githubusercontent.com/Rakshan-kaveri/takenote-app/main/docs/sync.png)](https://github.com/Rakshan-kaveri/takenote-app)
 
 - Opens PDF, PowerPoint and Word files, or starts from lined, grid, dots or Cornell paper
 - Stylus pressure with palm rejection, bright highlighters, your own colours, voice notes, pictures and video on the page
+- **Cross-platform reading:** the same pages, handwriting and pictures on every system, offline too, and as a PDF in Google Drive on devices without the app
 - Two-way sync between tablet and laptop through the student's own Google Drive, working offline and keeping both versions if they clash
 - Class folders with the date and time filled in, and export to PDF or PowerPoint
 - One JavaScript codebase packaged with Tauri (Rust) and Capacitor, built and opened on all four systems by GitHub Actions
